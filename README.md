@@ -28,5 +28,5 @@ I lead product design end to end — from the interface decision down to the des
 
 **Public experiments**
 
-- **[pixel-spellcraft](https://github.com/vhenvillyouvearvigs/pixel-spellcraft)** — a pixel-art spell-casting game (React + Vite)
+- **[pixel-spellcraft](https://vhenvillyouvearvigs.github.io/pixel-spellcraft/)** — a pixel-art spell-casting game, playable in the browser (React + Vite)
 - **[battle-wordle](https://github.com/vhenvillyouvearvigs/battle-wordle)** — real-time, head-to-head multiplayer Wordle
