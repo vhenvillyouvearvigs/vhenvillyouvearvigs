@@ -1,7 +1,10 @@
-<a name="endless-stairs"></a><picture>
+<p>
+<a name="endless-stairs"></a>
+<picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./art/endless-ascent.png">
   <img width="100%" src="./art/endless-ascent.gif" alt="A white cat in a red scarf climbs an impossible staircase above the clouds. Every lap brings it back to the same step.">
 </picture>
+</p>
 
 ### Hi, I’m Cindy.
 
