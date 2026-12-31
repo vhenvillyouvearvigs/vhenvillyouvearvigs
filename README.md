@@ -1,17 +1,29 @@
 <p>
-<a name="endless-stairs"></a>
+<a href="https://vhenvillyouvearvigs.github.io/vhenvillyouvearvigs/">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./art/endless-ascent.png">
-  <img width="100%" src="./art/endless-ascent.gif" alt="A white cat in a red scarf climbs an impossible staircase above the clouds. Every lap brings it back to the same step.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/after-hours.png">
+  <img width="100%" src="./art/after-hours.gif" alt="Play After Hours with sound. Two cats interview a microphone about wigs.">
 </picture>
+</a>
 </p>
 
 ### Hi, I’m Cindy.
 
 I design interfaces and make tiny games for people who always try to walk off the edge of the map.
 
-<a href="https://vhenvillyouvearvigs.github.io/vhenvillyouvearvigs/"><img src="./art/heart.png" width="18" alt="">&nbsp;<strong>Play After Hours</strong></a><br>
+<a href="https://vhenvillyouvearvigs.github.io/vhenvillyouvearvigs/"><img src="./art/heart.png" width="18" alt="">&nbsp;<strong>Play After Hours with sound</strong></a><br>
 <img src="./art/wand.png" width="18" alt="">&nbsp;[Cast&nbsp;a&nbsp;spell](https://vhenvillyouvearvigs.github.io/pixel-spellcraft/ "Play Pixel Spellcraft") &nbsp; <img src="./art/duel.png" width="18" alt="">&nbsp;[Fork&nbsp;a&nbsp;word&nbsp;duel](https://github.com/vhenvillyouvearvigs/battle-wordle "Battle Wordle source code")
+
+<details>
+<summary>Take the stairs</summary>
+
+<p>
+<a name="endless-stairs"></a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/endless-ascent.png">
+  <img width="100%" src="./art/endless-ascent.gif" alt="A white cat in a red scarf climbs an impossible staircase above the clouds. Every lap brings it back to the same step.">
+</picture>
+</p>
 
 <details>
 <summary>Walk off the edge</summary>
@@ -41,17 +53,4 @@ I make tiny maps for people who think they’ve walked off one.
 
 </details>
 </details>
-
-<details>
-<summary>One more question</summary>
-
-<p>
-<a href="https://vhenvillyouvearvigs.github.io/vhenvillyouvearvigs/">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./art/after-hours.png">
-  <img width="100%" src="./art/after-hours.gif" alt="Play After Hours. Two cats interview a microphone about wigs.">
-</picture>
-</a>
-</p>
-
 </details>
