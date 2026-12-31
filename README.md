@@ -1,32 +1,39 @@
-<h1 align="center">Cindy Liu</h1>
+<a name="endless-stairs"></a><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/endless-ascent.png">
+  <img width="100%" src="./art/endless-ascent.gif" alt="A white cat in a red scarf climbs an impossible staircase above the clouds. Every lap brings it back to the same step.">
+</picture>
 
-<p align="center">
-  <b>AI Product Lead &amp; Product Designer</b><br/>
-  I turn capable AI engines into products people actually finish.
+### Hi, I’m Cindy.
+
+I design interfaces and make tiny games for people who always try to walk off the edge of the map.
+
+<img src="./art/wand.png" width="18" alt="">&nbsp;[Cast&nbsp;a&nbsp;spell](https://vhenvillyouvearvigs.github.io/pixel-spellcraft/ "Play Pixel Spellcraft") &nbsp; <img src="./art/duel.png" width="18" alt="">&nbsp;[Fork&nbsp;a&nbsp;word&nbsp;duel](https://github.com/vhenvillyouvearvigs/battle-wordle "Battle Wordle source code")
+
+<details>
+<summary>Walk off the edge</summary>
+
+Oh, good. You found my spare sky.
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/spare-sky.png">
+  <img width="100%" src="./art/spare-sky.gif" alt="On the underside of the map, the white cat meets a black cat walking right side up. They touch noses in midair.">
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/cindyliu98">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:liuxindi@ust.hk">liuxindi@ust.hk</a>
-  &nbsp;·&nbsp;
-  Hong Kong
-</p>
+<details>
+<summary>Follow the black cat</summary>
 
----
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/other-side.png">
+  <img width="100%" src="./art/other-side.gif" alt="The staircase hangs upside down in a turquoise sky. The black cat walks its steps in reverse, and a heart floats where the key used to be.">
+</picture>
 
-I lead product design end to end — from the interface decision down to the design token. Product strategy, UX, and design systems, held to a Figma-native craft bar.
+### Hi, I’m the cat.
 
-**Currently building** in K-12 AI education, with product and design work spanning bilingual design systems and legal-AI training.
+I make tiny maps for people who think they’ve walked off one.
 
-**How I work**
+[Follow the white cat](#endless-stairs)
 
-- 🧩 &nbsp;Product strategy → user research → UX → shipped UI
-- 🎨 &nbsp;Design systems, tokens, and prototyping in Figma
-- 🤖 &nbsp;LLM product design — agents, evaluation, and guardrails
-- 🌏 &nbsp;Cantonese · Mandarin · English
-
-**Public experiments**
-
-- **[pixel-spellcraft](https://vhenvillyouvearvigs.github.io/pixel-spellcraft/)** — a pixel-art spell-casting game, playable in the browser (React + Vite)
-- **[battle-wordle](https://github.com/vhenvillyouvearvigs/battle-wordle)** — real-time, head-to-head multiplayer Wordle
+</details>
+</details>
